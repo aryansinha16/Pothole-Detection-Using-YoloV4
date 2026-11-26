@@ -5,7 +5,7 @@ import os
 from datetime import datetime
 
 class_name = []
-with open(r'C:/files/pathole/pothole detection/obj.names', 'r') as f:
+with open(r'utils/obj.names', 'r') as f:
     class_name = [cname.strip() for cname in f.readlines()]
 
 net1 = cv.dnn.readNet(r'utils/yolov4_tiny.weights', r'utils/yolov4_tiny.cfg')

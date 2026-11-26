@@ -1,4 +1,3 @@
 opencv-python
-datetime
 numpy
 geocoder
